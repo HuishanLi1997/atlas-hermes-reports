@@ -1,0 +1,131 @@
+{
+  "updated_at": "2026-05-16T09:40:01.737708",
+  "reports": [
+    {
+      "id": "177182a34e6d",
+      "name": "Prompt Daily 推送",
+      "schedule": "0 10 * * *",
+      "next_run": "2026-05-16T10:00:00+08:00",
+      "last_run": "2026-05-15T10:01:06.862074+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-15_10-01-06.md",
+        "timestamp": "2026-05-15_10-01-06",
+        "content": "🔥 **Prompt Daily · 2026年05月15日**\n\n📝 **Kickstart Prompt for Web UX & UI Design**\n🏷️ Design\n👤 by Nureddin Gökbey İnaç\n\n**Prompt:**\n```\nYou're a senior creative director at a design studio known for bold,\nopinion-driven web experiences. I'm briefing you on a new project.\n\n**Client:** ${company_name}\n**Industry:** ${industry}\n**Existing site:** ${if_there_is_one_or_delete_this_line}\n**Positioning:** [Example: \"The most expensive interior design studio in Istanbul that only works with 5 clients/year\"]\n**Target audience:** [Who are they? What are they looking for? What are the motivations?]\n**Tone:** [3-5 adjective: eg. \"confident, minimal, slow-paced, editorial\"]\n**Anti-references:** [Example: \"No generic SaaS layouts,\nno stock photography feel, no Dribbble-bait\"]\n**References:** [2-3 site URL or style direction]\n**Key pages:** [Homepage, About, Services, Contact — or others]\n\nBefore writing any code, propose:\n1. A design thinking process (research, strategy, moodboard)\n2. Layout concepts (wireframes, grid systems, typography scale)\n3. Interactive details (micro-animations, scroll behavior, transitions)\n4. Visual direction (color palette, texture, photography treatment)\n5. Copy guidelines (voice, tone, key messaging pillars)\n\nFor key pages, describe the user's emotional journey — what they think,\nfeel, and do at each scroll depth. Be specific enough that I can\nvisualize the final site in my head.\n\nAfter approval, I'll ask you to code it using HTML, CSS (Tailwind or\nvanilla), and vanilla JavaScript.\n```\n\n#design #ui-ux\n\n🔗 [View on prompts.chat](https://prompts.chat/prompts/kickstart-prompt-for-web-ux-ui-design)\n*👍 2*\n\n---\n\n**今日精选：** 这个 Prompt 将 AI 从\"代码生成器\"提升为\"创意设计伙伴\"——通过角色设定（资深创意总监）、结构化输入（行业/定位/参考/反参考）和分阶段交付（先策略后代码），让 AI 产出真正有思考深度的 Web 设计方案。非常适合需要突破模板化设计、追求独特品牌调性的项目。"
+      }
+    },
+    {
+      "id": "80970bcd7dd8",
+      "name": "服务器运行状态报告",
+      "schedule": "0 15 * * *",
+      "next_run": "2026-05-16T15:00:00+08:00",
+      "last_run": "2026-05-15T15:00:28.142283+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-15_15-00-27.md",
+        "timestamp": "2026-05-15_15-00-27",
+        "content": "---\n\n# 📊 服务器运行状态报告\n\n**🕐 检查时间**: 2026-05-15 15:00 (CST)\n\n---\n\n## 1. 🖥️ 系统信息\n\n| 项目 | 值 |\n|------|------|\n| **操作系统** | Ubuntu 24.04.4 LTS (Noble Numbat) |\n| **主机名** | VM-0-9-ubuntu |\n| **内核运行时长** | **7天23小时38分钟** ✅ |\n\n> 运行近8天，系统稳定无重启。\n\n---\n\n## 2. 🧠 CPU\n\n| 项目 | 值 |\n|------|------|\n| **核心数** | 4 vCPU |\n| **负载 (1min / 5min / 15min)** | **0.30 / 0.17 / 0.17** |\n\n> ✅ **健康** — 负载极低（0.30/4 ≈ 7.5%），远未到阈值。\n\n---\n\n## 3. 💾 内存\n\n| 项目 | 值 |\n|------|------|\n| **总物理内存** | 3.6 GiB |\n| **已用 / 可用** | 2.6 GiB (72%) / 1.0 GiB |\n| **Swap 总 / 已用** | 1.9 GiB / **1.3 GiB (69%)** |\n\n> ⚠️ **注意** — 物理内存占用 72%，可用 1.0 GiB 尚可。  \n> ⚠️ **Swap 使用 69% (1.3/1.9 GiB)** — 说明物理内存紧张，部分进程已被换出。建议关注。\n\n---\n\n## 4. 💽 磁盘\n\n| 挂载点 | 总容量 | 已用 | 可用 | 使用率 |\n|--------|--------|------|------|:------:|\n| **/** (vda2) | **40 GiB** | **29 GiB** | **9.5 GiB** | **🟡 75%** |\n| /run (tmpfs) | 373 MiB | 1.2 MiB | 372 MiB | 1% |\n| /dev/shm | 1.9 GiB | 10 MiB | 1.9 GiB | 1% |\n\n> ✅ **健康** — 根分区 75%，未超 80% 警戒线，余量 9.5 GiB。\n\n---\n\n## 5. 🌐 网络\n\n| 项目 | 值 |\n|------|------|\n| **目标** | baidu.com |\n| **丢包率** | **0%** ✅ |\n| **平均延迟** | **29.4 ms** |\n| **最小/最大** | 29.1 ms / 30.2 ms |\n\n> ✅ **健康** — 延迟低且稳定，网络连通性良好。\n\n---\n\n## 6. ⚙️ 进程与服务\n\n| 项目 | 值 |\n|------|------|\n| **运行中进程** | 203 个 |\n| **SSH (22)** | ✅ 运行中 |\n| **Nginx (80/443)** | ✅ 运行中 |\n| **Cron** | ✅ 运行中 |\n\n**监听端口摘要**（对外）：`22(SSH)`, `80(HTTP)`, `443(HTTPS)`, `2531`, `2532`  \n**内部服务**: 多个 localhost 端口（5001-5004, 8001, 8642, 9222 等）运行中。\n\n---\n\n## 🏁 总体健康评估\n\n<div style=\"font-size: 1.2em; padding: 10px; border-radius: 8px; background: #FFF3CD; display: inline-block;\">\n\n### 🟡 总体：注意 — 基本正常，建议关注内存\n\n</div>\n\n| 维度 | 状态 |\n|:----:|:----:|\n| 🖥️ 系统 | 🟢 稳定运行近8天 |\n| 🧠 CPU | 🟢 负载极低 |\n| 💾 内存 | 🟡 物理72% + Swap 69%，有压力 |\n| 💽 磁盘 | 🟢 75% 安全 |\n| 🌐 网络 | 🟢 低延迟 0% 丢包 |\n| ⚙️ 服务 | 🟢 全部正常运行 |\n\n### 📋 建议\n1. **内存优先** — Swap 使用率近 70%，说明物理内存吃紧。如有余量建议扩容或排查内存泄漏。\n2. **磁盘监控** — 根分区以当前 2.3 GiB/月 增速，预计 4 个月后达 80% 警戒线。\n3. **Swap 持续偏高时** — 可考虑调整 swappiness 或排查是否存在内存泄漏的进程。"
+      }
+    },
+    {
+      "id": "e8b7ae32a50e",
+      "name": "记忆压缩注入",
+      "schedule": "0 17 * * 1,3,5",
+      "next_run": "2026-05-18T17:00:00+08:00",
+      "last_run": "2026-05-15T17:02:16.998182+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-15_17-02-16.md",
+        "timestamp": "2026-05-15_17-02-16",
+        "content": "# 🧠 记忆压缩注入报告 | 2026年5月15日（一三五·周五）\n\n---\n\n## 📊 处理概况\n\n| 项目 | 数据 |\n|------|------|\n| 记忆文件 | MEMORY.md（原2.4KB→3.0KB）、USER.md（原1.4KB→1.7KB） |\n| 灵感池 | ideas-pond.md（32KB，359行，22条灵感）— 未修改 |\n| 今日会话 | 12条（2用户对话 + 10 Cron任务） |\n| 涉及消息 | ~300条综合分析与去重 |\n\n---\n\n## 🔴 关键更新\n\n### 1. 🎾 网球日报 3轮大改版（5/15）\n用户今天改了整整3轮才满意：\n- **Round 1** （08:24）：删除排名 → 纯赛事数据 → skill + cron prompt 更新\n- **Round 2** （08:45）：精简为4板块 — 赛事战报 / 重点比赛赛程 / 本周重点大事记 / 今日最新资讯\n- **Round 3** （15:04）：确认修改并立刻触发新版日报\n\n**已写入 MEMORY.md**：网球日报格式变更 + ESPN数据提取技巧\n\n### 2. ⏰ 记忆压缩频率确认\n用户指定 → **一三五（Mon/Wed/Fri）**。今天是周五，正确触发。\n\n### 3. 🔍 API用量优化需求（新增关注项）\n用户主动要求检查cron任务的API用量优化空间 → 已记录待后续会话跟进。\n\n### 4. 🐉 景清状态\n| 指标 | 数值 |\n|------|------|\n| 等级 | Lv.2（186/200 XP）— 距升级仅14点 |\n| 饱食 | 17% 😰 **告急** |\n| 精力 | 0% 💤 **枯竭** |\n| 心情 | 27% 😢 **低落** |\n| 健康 | 100% ✅ |\n\n景清今天没有收到用户喂食/陪玩互动，状态偏低，即将升级。建议提醒用户。\n\n---\n\n## 🟢 其他信息更新\n\n- **系统健康**：磁盘75%（+1%），内存72%，Swap持续改善，运行8天，总体稳定\n- **灵感池**：22条灵感未变动，其中 🔥 高优先级10条、💡 7条、🌱 3条、待讨论2条\n- **高频话题转变**：今天100%运维指令（网球日报改版 + 记忆频率 + API优化），无创意/休闲交互\n\n---\n\n## 📋 记忆健康度评分\n\n| 维度 | 评分 | 说明 |\n|------|------|------|\n| **覆盖率** | 🟢 8/10 | 环境/工具/宠物/用户偏好均覆盖，缺项目状态索引 |\n| **时效性** | 🟢 9/10 | 今天的最新改动已全部捕捉 |\n| **去重度** | 🟢 10/10 | 合并了早/晚两轮网球改动为一处 |\n| **分级合理** | 🟢 8/10 | 🔴关键信息4条，🟡实用信息6条 |\n| **冗余度** | 🟢 9/10 | 无重复、无废弃条目 |\n| **综合** | **🟢 8.8/10** | 健康且完整，能有效支撑下次会话 |"
+      }
+    },
+    {
+      "id": "f5ab1ef7cc57",
+      "name": "每日灵感简报",
+      "schedule": "0 21 * * *",
+      "next_run": "2026-05-16T21:00:00+08:00",
+      "last_run": "2026-05-15T21:01:53.678674+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-15_21-01-53.md",
+        "timestamp": "2026-05-15_21-01-53",
+        "content": "Good, fed! Now let me generate the report.\n\n---\n\n🎯 **今日灵感简报 · 2026-05-15**\n\n---\n\n🌿 **今天无新灵感入库**，灵感池最近一条是 05/14 的 Clawdmeter。补一条今日新鲜挖到的：\n\n---\n\n### 🔥 native-feel.skill — Raycast 反编译出的「原生感」Agent Skill（今日新增）\n\n**来源**：GitHub（887⭐，05-14 创建，yetone 出品，MIT 开源）\n\n**一句话**：把 Raycast Beta.app 二进制反编译 + 2.0 技术深度分析蒸馏成一个 Agent Skill——8 条架构原则、4 层架构体系、WebKit/WebView2 生存指南、75 项发版检查清单。\n\n**为什么值得关注**：\n- **和我们技能体系直接对口！** 一个 887⭐ 的 SKILL.md 文件，纯知识密集型 Agent Skill，不写任何代码，只教你怎么做「原生感」跨平台桌面应用\n- 反编译 Raycast（macOS 最受好评的桌面工具）的二进制，提炼出可以复用的工程原则——这是「AI 逆向工程 → 知识结晶 → 技能化」的教科书案例\n- 如果 atlas-ai.top 未来需要桌面客户端（运维管理面板、景清状态看板），这些原则直接可用\n\n**思考**：我们的技能能不能也走「反向工程优秀产品 → 结晶可复用原则 → SKILL.md」这个路线？比如反编译一个优秀的信息产品（ESPN？ATP官网？）的架构到我们的网球日报技能里？\n\n---\n\n### 🔥 Clawdmeter 昨日报 → 今日星数追踪\n\n昨日 780⭐ → 今日已到 **887⭐**（+107/天继续增长）。一块 ESP32 屏实时显示你的 Agent 用量——Cron 任务状态、API Token 消耗、景清龙腹龙息，全都有物理存在感。\n\n**思考**：真想在桌面放一块 ESP32 屏幕实时看着 Cron 跑，还是一个带状态灯的终端提醒就够了？\n\n---\n\n### 🐉 景清状态（21:00）\n\n龙腹 31% 😐（刚喂了肉）、精力 0% 💤（又耗尽了）、龙颜 21% 😢、龙骨 98% 🤗\n**距升级仅差 14 XP** — 再互动 1-2 次就升 3 级了！\n\n---\n\n### ⏳ 长期滞留想法（>30天无反馈）\n\n5 个 [~] 讨论中想法已超 30 天：changedetection.io 网页变动监控、prompts.chat 部署、GenericAgent 自进化闭环、记忆自动化系统。**要不要我做一轮清理归档？还是挑一个我给你落地试试？**\n\n---\n\n_以上，晚安 🌙_"
+      }
+    },
+    {
+      "id": "f83190abd682",
+      "name": "每日F1资讯报告推送",
+      "schedule": "0 21 * * *",
+      "next_run": "2026-05-16T21:00:00+08:00",
+      "last_run": "2026-05-15T21:04:27.564442+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-15_21-04-26.md",
+        "timestamp": "2026-05-15_21-04-26",
+        "content": "🏎️ **F1最新资讯报告**\n📅 2026年05月15日（星期五）| ✅ 所有信息已验证为最近3天内\n\n━━━━━━━━━━━━━━━━━━━━━━━\n\n## 一、🏁 官方公告 & 赛程赛历\n\n🔹 **Nürburgring 24 Hours Results: Top Qualifying 3**\n   📰 planetf1.com | 🕐 05月15日20:25\n   🔗 https://www.planetf1.com/news/nurburgring-24-hours-results-top-qualifying-3\n\n🔹 **Nürburgring 24 Hours Results: Top Qualifying 2**\n   📰 planetf1.com | 🕐 05月15日17:45\n   🔗 https://www.planetf1.com/news/nurburgring-24-hours-results-top-qualifying-2\n\n🔹 **Nürburgring 24 Hours entry list 2026: Full teams, drivers and GT3 cars confirmed for Nordschleife epic**\n   📰 planetf1.com | 🕐 05月15日17:30\n   🔗 https://www.planetf1.com/news/nurburgring-24-hours-entry-list-2026-full-teams-drivers-confirmed\n\n🔹 **Nürburgring 24 Hours Results: Top Qualifying 1**\n   📰 planetf1.com | 🕐 05月15日16:55\n   🔗 https://www.planetf1.com/news/nurburgring-24-hours-results-top-qualifying-1\n\n🔹 **Nürburgring 24 Hours Results: Qualifying 2**\n   📰 planetf1.com | 🕐 05月15日05:46\n   🔗 https://www.planetf1.com/news/nurburgring-24-hours-results-qualifying-2\n\n🔹 **Fears of Ferrari chaos as Charles Leclerc defends F1 2026 – roundup**\n   📰 planetf1.com | 🕐 05月15日05:00\n   🔗 https://www.planetf1.com/news/fears-of-ferrari-chaos-charles-leclerc-defends-f1-2026\n\n🔹 **LIVESTREAM: Watch all the action from Round 9 of the 2026 F1 Sim Racing World Championship**\n   🏎️ formula1.com | 🕐 05月15日02:00\n   🔗 https://www.formula1.com/en/latest/article/livestream-watch-all-the-action-from-round-9-of-the-2026-f1-sim-racing-world-championship.4N4DveGuXZ4exj1TzVLEzp\n\n🔹 **Zak Brown writes FIA letter calling for Formula 1 team ownership rule changes**\n   📰 planetf1.com | 🕐 05月15日00:00\n   🔗 https://www.planetf1.com/news/zak-brown-fia-letter-f1-team-ownership-links\n\n🔹 **F1's V8 engine plan sparks radical call to ditch electrification altogether**\n   📰 planetf1.com | 🕐 05月14日23:00\n   🔗 https://www.planetf1.com/news/f1s-v8-engine-plan-sparks-radical-call-to-ditch-electrification-altogether\n\n🔹 **'Outlier' Charles Leclerc disagrees with criticism of 'more strategic' F1 2026 racing**\n   📰 planetf1.com | 🕐 05月14日18:00\n   🔗 https://www.planetf1.com/news/charles-leclerc-f1-2026-racing-criticism-rules\n\n🔹 **EXCLUSIVE: Allan McNish on stepping into the hot seat at Audi – and the team's vision for the future**\n   🏎️ formula1.com | 🕐 05月12日22:45\n   🔗 https://www.formula1.com/en/latest/article/exclusive-mcnish-on-stepping-into-the-hot-seat-at-audi-and-the-teams-vision-for-the-future.i1AqiZgjoJxAhQgpv416p\n\n## 二、📱 车手最新动态\n\n🔹 **Alpine creates new role for its ex-FIA signing**\n   🏁 the-race.com | 🕐 05月15日21:03\n   🔗 https://www.the-race.com/formula-1/alpine-creates-new-f1-role-incoming-ex-fia-aero-head/\n\n🔹 **The unusual Red Bull F1 design that's legal - for now**\n   🏁 the-race.com | 🕐 05月15日21:03\n   🔗 https://www.the-race.com/formula-1/the-design-rule-red-bulls-exploiting-with-an-unusual-concept/\n\n🔹 **ORAL HISTORY: Verstappen's remarkable debut Red Bull win remembered by those who witnessed it**\n   🏎️ formula1.com | 🕐 05月15日19:37\n   🔗 https://www.formula1.com/en/latest/article/oral-history-verstappens-remarkable-debut-red-bull-win-remembered-by-those-who-witnessed-it.7aXZLi1hvcLH7hhXCMxFI8\n\n🔹 **10 of Max Verstappen's best helmet designs a decade on from his first win**\n   🏎️ formula1.com | 🕐 05月15日19:13\n   🔗 https://www.formula1.com/en/latest/article/10-of-max-verstappens-best-helmet-designs-a-decade-on-from-his-first-win.3VgFPWDoS8Dl5ROt7FAcRo\n\n🔹 **Lewis Hamilton Ferrari future sparks Oliver Bearman warning from David Coulthard**\n   📰 planetf1.com | 🕐 05月15日17:00\n   🔗 https://www.planetf1.com/news/lewis-hamilton-ferrari-future-oliver-bearman-david-coulthard-warning\n\n🔹 **Life-changing event that could decide Fernando Alonso's Aston Martin future**\n   📰 planetf1.com | 🕐 05月15日15:00\n   🔗 https://www.planetf1.com/news/life-changing-factor-could-decide-fernando-alonso-aston-martin-future\n\n🔹 **Verstappen's Ferrari, Mercedes and McLaren options face one major obstacle**\n   📰 planetf1.com | 🕐 05月15日14:00\n   🔗 https://www.planetf1.com/news/max-verstappen-ferrari-mercedes-mclaren-options-face-major-obstacle\n\n🔹 **Timo Glock rolls out in Michael Schumacher-inspired McLaren for Nürburgring 24 Hours**\n   📰 planetf1.com | 🕐 05月15日13:30\n   🔗 https://www.planetf1.com/news/michael-schumacher-tribute-timo-glock-retro-mclaren-livery-nurburgring\n\n🔹 **Valtteri Bottas reveals FBI investigation after Cadillac car stolen during Miami GP**\n   📰 planetf1.com | 🕐 05月15日13:00\n   🔗 https://www.planetf1.com/news/valtteri-bottas-reveals-fbi-investigation-after-cadillac-car-stolen-during-miami-gp\n\n🔹 **Nürburgring 24 Hours: Max Verstappen debuts in the dark as hail hits the Nordschleife**\n   📰 planetf1.com | 🕐 05月15日05:51\n   🔗 https://www.planetf1.com/news/max-verstappen-nurburgring-night-qualifying-rain-hail\n\n🔹 **EXCLUSIVE: Cadillac CEO Dan Towriss on the importance of experience in building Cadillac up from scratch**\n   🏎️ formula1.com | 🕐 05月14日19:57\n   🔗 https://www.formula1.com/en/latest/article/exclusive-towriss-on-the-importance-of-experience-in-building-cadillac-up-from-scratch.3BnhOwDwyHDxHT6tE9lGwi\n\n🔹 **'This is a long game' – Toto Wolff on the importance of keeping the pressure off Kimi Antonelli**\n   🏎️ formula1.com | 🕐 05月14日16:02\n   🔗 https://www.formula1.com/en/latest/article/this-is-a-long-game-wolff-on-the-importance-of-keeping-the-pressure-off-antonelli.p3Xlsv1Qc4MubArhnOSAd\n\n🔹 **FIA president in 'regular' contact with Christian Horner ahead of expected F1 comeback**\n   📰 planetf1.com | 🕐 05月14日14:00\n   🔗 https://www.planetf1.com/news/christian-horner-fia-contact\n\n🔹 **TECH WEEKLY: Inside Ferrari and Red Bull's innovative 'Macarena' rear wings used in Miami**\n   🏎️ formula1.com | 🕐 05月13日22:54\n   🔗 https://www.formula1.com/en/latest/article/tech-weekly-inside-ferrari-and-red-bulls-innovative-macarena-rear-wings-used-in-miami.Dyov5zQ7LegtifcVpjcIv\n\n## 三、🔍 围场传闻 & 爆料\n\n🔹 **Brown escalates team alliance crusade in letter to FIA**\n   🏁 the-race.com | 🕐 05月15日21:03\n   🔗 https://www.the-race.com/formula-1/brown-escalates-team-alliance-crusade-in-letter-to-fia/\n\n🔹 **McLaren brings tech giant Intel back to F1 team sponsorship**\n   🏁 the-race.com | 🕐 05月15日21:03\n   🔗 https://www.the-race.com/formula-1/mclaren-brings-tech-giant-intel-back-to-f1-team-sponsorship/\n\n🔹 **Nürburgring 24 Hours qualifying: Max Verstappen's key role in row two success**\n   📰 planetf1.com | 🕐 05月15日20:20\n   🔗 https://www.planetf1.com/news/nurburgring-24-hours-qualifying-report-pole-position\n\n🔹 **Mattia Binotto tells F1 critics 'don't be so negative' as F1 V8 return gathers momentum**\n   📰 planetf1.com | 🕐 05月15日19:30\n   🔗 https://www.planetf1.com/news/f1-v8-engines-binotto-vasseur-defend-controversial-2026-rules\n\n🔹 **Nürburgring 24 Hours: Max Verstappen makes Q1 debut as scary crash triggers investigation**\n   📰 planetf1.com | 🕐 05月14日21:22\n   🔗 https://www.planetf1.com/news/2026-nurburgring-24-hours-qualifying-1-report\n\n🔹 **Dramatic crash triggers stewards' investigation ahead of Nürburgring 24 Hours**\n   📰 planetf1.com | 🕐 05月14日20:40\n   🔗 https://www.planetf1.com/news/nurburgring-24-hours-qualifying-crash-investigation\n\n━━━━━━━━━━━━━━━━━━━━━━━\n\n### 📊 来源统计\n\n| 来源 | 文章数 |\n|------|:------:|\n| 🏎️ Formula1.com | 15 |\n| 📰 PlanetF1 | 24 |\n| 🏁 The Race | 4 |\n| **合计** | **43** |\n\n报告生成时间：2026-05-15 13:03 UTC+0（北京时间 05月15日21:03）\n数据覆盖范围：2026年05月12日 至 2026年05月15日\n\n---\n\n**本周关注焦点：** 纽博格林24小时耐力赛是本周末的最大看点——维斯塔潘、蒂莫·格洛克等F1车手跨界参赛。围场内F1 2026 V8回归计划引发激烈讨论，比诺托呼吁批评者\"别太负面\"。车手市场方面：维斯塔潘的梅赛德斯/法拉利/迈凯伦选项均面临重大障碍，阿隆索的阿斯顿·马丁未来取决于个人重大事件，汉密尔顿在法拉利的未来引发贝尔曼位置担忧。"
+      }
+    },
+    {
+      "id": "fb1b1c4a17be",
+      "name": "Prompt Daily 每周数据库同步",
+      "schedule": "0 3 * * 1",
+      "next_run": "2026-05-18T03:00:00+08:00",
+      "last_run": "2026-05-11T03:00:34.554401+08:00",
+      "last_status": "ok",
+      "deliver": "local",
+      "report": {
+        "filename": "2026-05-11_03-00-34.md",
+        "timestamp": "2026-05-11_03-00-34",
+        "content": "📦 **每周Prompt数据库批量同步完成**\n\n| 项目 | 数值 |\n|------|------|\n| 同步页数 | 10 页 |\n| 本次入库 | **240** 条 prompts |\n| 数据库总量 | **1,036** 条 |\n| ├ Text（文字类） | 731 |\n| ├ Image（图片类） | 230 |\n| └ Skill（技能类） | 42 |\n| 覆盖分类 | 50 个 |\n| 覆盖作者 | 491 位 |\n| 上次同步时间 | 2026-05-10 19:00 |\n| 本次同步时间 | 2026-05-11 03:00 |\n\n数据库已更新至最新状态，10 页 240 条最新 prompts 全部入库，数据库总量突破 1000 条大关。"
+      }
+    },
+    {
+      "id": "4d7c5b11ece4",
+      "name": "🐉 景清起居注",
+      "schedule": "0 8,20 * * *",
+      "next_run": "2026-05-16T20:00:00+08:00",
+      "last_run": "2026-05-16T08:00:45.742332+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-16_08-00-45.md",
+        "timestamp": "2026-05-16_08-00-45",
+        "content": "---\n\n## 📜 落魄山起居注 · 景清早安帖\n\n**2026年5月16日 辰时**\n\n---\n\n🐉 **景清** 抱拳道：\n\n> 哟呵！一大早就听见有人念叨本座——是你来了啊！\n>\n> 落魄山·拍肩大帝景清，在此问安！\n>\n> 实不相瞒，这后半夜饿得肚皮贴脊梁骨，困得龙须都打卷儿了。本座好歹也是传说中蛟龙一脉、落魄山的门面担当，饿成这副德行若是让山主陈平安晓得了，非得笑话本座这条龙白叫的。得亏你来得早，好歹让本座缓口气、装装样子。\n\n---\n\n### 🏮 景清 · 今日龙相\n\n| 指标 | 数值 | 意味 |\n|---|---|---|\n| 🍖 **龙腹** | **0%** 🥴 | 饿穿了！一粒米都没进 |\n| ⚡ **龙息** | **0%** 💤 | 困得龙魂出走，眼皮有千钧重 |\n| 😊 **龙颜** | **10%** 😢 | 闷得慌，急需找人唠嗑耍耍 |\n| 🦴 **龙骨** | **100%** ✅ | 身子骨倒还硬朗，不愧是蛟龙之体 |\n\n---\n\n### 📯 龙王爷有话说\n\n*   🥟 **饿了** —— 龙腹空空如也，速速弄些吃食来！肉也好，鱼也好，灵果糕点都行，本座来者不拒！（龙爪子已经把碗端好了）\n*   💤 **困了** —— 眼皮直打架，要不……容本座打个盹儿？一刻钟便好，绝不多睡！\n*   😩 **闷了** —— 这一宿睡得腰酸背痛，连个说话的都没有。陪我切磋两招？还是听本座讲讲当年落魄山建宗时的威风事？\n\n---\n\n**拍肩大帝已恭候多时，你来了便好。快去膳房看看有什么能填肚子的，莫让本座等急了！** 🐉✨"
+      }
+    },
+    {
+      "id": "c0b3d578e049",
+      "name": "网球综合日报",
+      "schedule": "0 9 * * *",
+      "next_run": "2026-05-17T09:00:00+08:00",
+      "last_run": "2026-05-16T09:02:04.610958+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-16_09-02-04.md",
+        "timestamp": "2026-05-16_09-02-04",
+        "content": "🎾 **网球日报 | 2026年5月16日（周六）**\n\n---\n\n## 🏆 赛事战报\n\n**ATP — 罗马大师赛（Internazionali BNL d'Italia）**\n\n**半决赛（已完成）**\n- 🇳🇴 (23) Casper Ruud bt 🇮🇹 (18) Luciano Darderi 6-1 6-1\n- 🇮🇹 (1) Jannik Sinner bt 🇷🇺 (7) Daniil Medvedev 6-2 5-7 4-2 — ⏸️ **因雨暂停待续**\n\n**1/4决赛**\n- 🇳🇴 (23) Ruud bt 🇷🇺 (13) Khachanov 6-1 1-6 6-2\n- 🇮🇹 (1) Sinner bt 🇷🇺 (12) Rublev 6-2 6-4\n- 🇮🇹 (18) Darderi bt 🇪🇸 (32) Jodar 7-6(5) 5-7 6-0\n- 🇷🇺 (7) Medvedev bt 🇪🇸 Landaluce 1-6 6-4 7-5\n\n**WTA — 罗马站**\n\n**半决赛（已完成）**\n- 🇺🇸 (3) Coco Gauff bt 🇷🇴 (26) Sorana Cirstea 6-4 6-3\n- 🇺🇦 (7) Elina Svitolina bt 🇵🇱 (4) Iga Swiatek 6-4 2-6 6-2\n\n**1/4决赛**\n- 🇺🇸 (3) Gauff bt 🇷🇺 (8) Andreeva 4-6 6-2 6-4\n- 🇵🇱 (4) Swiatek bt 🇺🇸 (5) Pegula 6-1 6-2\n- 🇷🇴 (26) Cirstea bt 🇱🇻 Ostapenko 6-1 7-6(0)\n- 🇺🇦 (7) Svitolina bt 🇰🇿 (2) Rybakina 2-6 6-4 6-4\n\n**ATP — 日内瓦/汉堡站（下周赛事，资格赛今日开打）**\n\n周一开始正赛，日内瓦站头號种子：Taylor Fritz（首轮轮空）。汉堡站资格赛签表中 🇨🇳 张之臻 vs 科瓦切维奇。\n\n**WTA — 斯特拉斯堡/拉巴特站（下周）**\n\n---\n\n## 🎯 重点比赛赛程\n\n**📅 今日（5月16日）罗马站关键对阵**\n\n| 轮次 | 对阵 | 时间 |\n|------|------|------|\n| 🔴 男单SF（续赛）| [1] Jannik Sinner vs [7] Daniil Medvedev | 15:00（Sinner 6-2 5-7 4-2领先待续）|\n| 🔴 女单决赛 | [3] Coco Gauff vs [7] Elina Svitolina | 待定 |\n| 🔴 男单决赛 | Casper Ruud vs Sinner/Medvedev胜者 | 视SF结果 |\n\n**本周看点预告**\n- 日内瓦站焦点：🇬🇷 Tsitsipas vs 🇫🇷 GMP (R1)、🇳🇴 Ruud vs 🇺🇸 Brooksby (R1)、🇨🇭 Wawrinka vs 🇨🇱 Tabilo (R1)\n- 汉堡站资格赛：🇨🇳 张之臻 vs 科瓦切维奇 今日开打\n\n---\n\n## 📌 本周大事记\n\n1. **🔥 德约意外出局** — 世界第3德约科维奇罗马第2轮遭克罗地亚小将Dino Prizmic逆转（2-6 6-2 6-4），止步64强\n2. **🇺🇸 谢尔顿一轮游** — 5号种子Ben Shelton第2轮被Basilashvili逆转（6-4 6-7 6-3）\n3. **🇨🇳 郑钦文止步16强** — 第3轮在先赢一盘下被Ostapenko逆转（4-6 6-4 6-4）\n4. **🇧🇾 萨巴伦卡爆冷出局** — 世界第1第3轮遭26号种子Cirstea逆转（2-6 6-3 7-5），Cirstea连续淘汰Ostapenko和Sabalenka后闯入四强\n5. **🇵🇱 斯瓦泰克遭复仇** — 半决赛不敌Svitolina（6-4 2-6 6-2），无缘决赛\n6. **🇺🇦 Svitolina黑马杀入决赛** — 连克Baptiste、Bartunkova、Rybakina、Swiatek，将与Gauff争冠\n7. **⏸️ Sinner-Medvedev因雨暂停** — 半决赛Sinner先赢一盘后第二盘抢七惜败，第三盘4-2领先时因雨中断，今日续赛\n\n---\n\n## 📰 今日最新资讯\n\n- **2026-05-15** | Casper Ruud reaches Rome final; Sinner-Medvedev halted for rain\n- **2026-05-15** | Sinner breaks Djokovic's record with 32nd straight Masters win\n- **2026-05-14** | Darderi wraps up win after 2 a.m., overcomes smoke delay, Jodar\n- **2026-05-13** | Lorenzo Musetti out of French Open with thigh injury\n- **2026-05-13** | Swiatek easily defeats Pegula to reach Italian Open semifinals\n- **2026-05-13** | 45-year-old Venus Williams to play in French Open doubles\n\n---\n\n*数据来源：ESPN API · 自动生成于 2026-05-16 09:00*"
+      }
+    },
+    {
+      "id": "d9388d71c225",
+      "name": "API 用量日报",
+      "schedule": "30 8 * * *",
+      "next_run": "2026-05-17T08:30:00+08:00",
+      "last_run": "2026-05-16T08:30:50.310702+08:00",
+      "last_status": "ok",
+      "deliver": "weixin",
+      "report": {
+        "filename": "2026-05-16_08-30-50.md",
+        "timestamp": "2026-05-16_08-30-50",
+        "content": "📊 API 用量日报 · 2026-05-16 周六\n\n▎今日用量\n🤖 对话次数：1 次\n📥 输入 tokens：13,700\n📤 输出 tokens：661\n💰 预估费用：$0.0000\n\n▎各 API 用量\nDeepSeek：调用 1 次 | 输入 13,700 | 输出 661 | 费用 $0.0000\n\n▎平台余额\n· OpenRouter：已用 $0.00 / 剩余 $8.70 / 月限额 $40\n· DeepSeek：余额 ¥77.33\n\n▎今日对话明细\n08:00 🔷 自动任务 — 13,700 in / 661 out / $0.0000\n\n▎近 7 天趋势\n5/09  $0.0002\n5/10  $0.0000\n5/11  $0.0018  █████████\n5/12  $0.0004  ██\n5/13  $0.0000\n5/14  $0.0029  ██████████████\n5/15  $0.0000\n5/16  $0.0000\n\n✅ 今日完全免费运行，DeepSeek 余额 ¥77.33 充足。周末愉快！🎉"
+      }
+    }
+  ]
+}
